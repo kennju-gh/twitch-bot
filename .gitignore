@@ -12,5 +12,5 @@ wheels/
 .env
 
 # DB
-tokens.db
+tokens.db*
 *.tio.tokens.json
