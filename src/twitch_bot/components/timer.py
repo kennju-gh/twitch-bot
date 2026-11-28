@@ -32,7 +32,7 @@ class TimerComponent(commands.Component):
 
         i = 0
         while True:
-            await asyncio.sleep(240)
+            await asyncio.sleep(600)
 
             if self.message_count >= 1:
                 try:

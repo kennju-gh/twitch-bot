@@ -20,10 +20,10 @@ class CommandsComponent(commands.Component):
     async def instagram_cmd(self, ctx: commands.Context) -> None:
         await ctx.reply(f"Instagram: {INSTAGRAM_URL}")
 
-    @commands.command(name="ds", aliases=["дс", "дискорд"])
-    @commands.cooldown(rate=1, per=60, key=commands.BucketType.chatter)
-    async def discord_cmd(self, ctx: commands.Context) -> None:
-        await ctx.reply(f"Discord: {DISCORD_URL}")
+    # @commands.command(name="ds", aliases=["дс", "дискорд"])
+    # @commands.cooldown(rate=1, per=60, key=commands.BucketType.chatter)
+    # async def discord_cmd(self, ctx: commands.Context) -> None:
+    #     await ctx.reply(f"Discord: {DISCORD_URL}")
 
     @commands.command(name="steam", aliases=["стим"])
     @commands.cooldown(rate=1, per=60, key=commands.BucketType.chatter)
